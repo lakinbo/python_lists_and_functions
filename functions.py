@@ -26,7 +26,6 @@ area(breadth=12)
 
 def introduce(name, age):
     print(f"{name} is {age} years old")
-    print(message)
 
 introduce("Toni", 17)
 introduce(age=17,name="Toni")
@@ -36,3 +35,6 @@ def show_message():
     print(message)
 
 show_message()
+
+
+print(int(10/6))
